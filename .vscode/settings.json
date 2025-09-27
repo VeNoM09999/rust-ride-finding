@@ -1,0 +1,6 @@
+{
+    "todo-tree.tree.showBadges": true,
+    "todo-tree.tree.scanMode": "current file",
+    "todo-tree.tree.showCountsInTree": true,
+    "todo-tree.tree.disableCompactFolders": false
+}

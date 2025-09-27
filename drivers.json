@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "name": "Driver A",
+    "location": [28.710220415056, 77.17646906337033],
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Driver B",
+    "location": [28.710325432133, 77.177154431231],
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Driver C",
+    "location": [28.710220415056, 77.17646906337033],
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Driver D",
+    "location": [28.710840214564, 77.177839943991],
+    "available": false
+  },
+  {
+    "id": 5,
+    "name": "Driver E",
+    "location": [28.711220879946, 77.178193572732],
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "Driver F",
+    "location": [28.711839431283, 77.178963245213],
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "Driver G",
+    "location": [28.711720054957, 77.179138740159],
+    "available": false
+  },
+  {
+    "id": 8,
+    "name": "Driver H",
+    "location": [28.71119230365, 77.179700703724],
+    "available": true
+  },
+  {
+    "id": 9,
+    "name": "Driver I",
+    "location": [28.712239417015, 77.179975593901],
+    "available": true
+  },
+  {
+    "id": 10,
+    "name": "Driver J",
+    "location": [28.713204215982, 77.180189032715],
+    "available": false
+  },
+  {
+    "id": 11,
+    "name": "Driver K",
+    "location": [28.713674384722, 77.180741314225],
+    "available": true
+  },
+  {
+    "id": 12,
+    "name": "Driver L",
+    "location": [28.714803728433, 77.181314897211],
+    "available": true
+  },
+  {
+    "id": 13,
+    "name": "Driver M",
+    "location": [28.715472058532, 77.181937819345],
+    "available": false
+  },
+  {
+    "id": 14,
+    "name": "Driver N",
+    "location": [28.71622878374, 77.182309978712],
+    "available": true
+  },
+  {
+    "id": 15,
+    "name": "Driver O",
+    "location": [28.717318651314, 77.183210152129],
+    "available": true
+  },
+  {
+    "id": 16,
+    "name": "Driver P",
+    "location": [28.718028157924, 77.184038499932],
+    "available": false
+  },
+  {
+    "id": 17,
+    "name": "Driver Q",
+    "location": [28.719182532195, 77.184791210293],
+    "available": true
+  },
+  {
+    "id": 18,
+    "name": "Driver R",
+    "location": [28.720075336002, 77.185564218084],
+    "available": false
+  },
+  {
+    "id": 19,
+    "name": "Driver S",
+    "location": [28.72144374843, 77.186115734095],
+    "available": true
+  },
+  {
+    "id": 20,
+    "name": "Driver T",
+    "location": [28.722315881287, 77.186678205523],
+    "available": true
+  },
+  {
+    "id": 21,
+    "name": "Driver U",
+    "location": [28.723430912835, 77.187210453994],
+    "available": false
+  },
+  {
+    "id": 22,
+    "name": "Driver V",
+    "location": [28.724157318974, 77.188093515743],
+    "available": true
+  },
+  {
+    "id": 23,
+    "name": "Driver W",
+    "location": [28.725129704507, 77.188657671345],
+    "available": true
+  },
+  {
+    "id": 24,
+    "name": "Driver X",
+    "location": [28.726107548679, 77.189202765743],
+    "available": false
+  },
+  {
+    "id": 25,
+    "name": "Driver Y",
+    "location": [28.727093947415, 77.189912753275],
+    "available": true
+  },
+  {
+    "id": 26,
+    "name": "Driver Z",
+    "location": [28.728035707357, 77.190274828634],
+    "available": false
+  },
+  {
+    "id": 27,
+    "name": "Driver AA",
+    "location": [28.729204890258, 77.190642295632],
+    "available": true
+  },
+  {
+    "id": 28,
+    "name": "Driver AB",
+    "location": [28.730410761039, 77.191031138003],
+    "available": true
+  },
+  {
+    "id": 29,
+    "name": "Driver AC",
+    "location": [28.731188032063, 77.191623924042],
+    "available": false
+  },
+  {
+    "id": 30,
+    "name": "Driver AD",
+    "location": [28.732379236241, 77.192428269337],
+    "available": true
+  },
+  {
+    "id": 31,
+    "name": "Driver AE",
+    "location": [28.733391015536, 77.193091426556],
+    "available": true
+  },
+  {
+    "id": 32,
+    "name": "Driver AF",
+    "location": [28.734277689104, 77.193908472846],
+    "available": false
+  },
+  {
+    "id": 33,
+    "name": "Driver AG",
+    "location": [28.73507865203, 77.194236542478],
+    "available": true
+  },
+  {
+    "id": 34,
+    "name": "Driver AH",
+    "location": [28.736417825051, 77.194973358241],
+    "available": false
+  },
+  {
+    "id": 35,
+    "name": "Driver AI",
+    "location": [28.737143352397, 77.195473676053],
+    "available": true
+  },
+  {
+    "id": 36,
+    "name": "Driver AJ",
+    "location": [28.738515761828, 77.196232586497],
+    "available": true
+  },
+  {
+    "id": 37,
+    "name": "Driver AK",
+    "location": [28.739332296957, 77.196891249521],
+    "available": false
+  },
+  {
+    "id": 38,
+    "name": "Driver AL",
+    "location": [28.740197852246, 77.197614118865],
+    "available": true
+  },
+  {
+    "id": 39,
+    "name": "Driver AM",
+    "location": [28.741039322891, 77.198113675101],
+    "available": true
+  },
+  {
+    "id": 40,
+    "name": "Driver AN",
+    "location": [28.742370469237, 77.199303924436],
+    "available": false
+  },
+  {
+    "id": 41,
+    "name": "Driver AO",
+    "location": [28.743058693785, 77.199776456497],
+    "available": true
+  },
+  {
+    "id": 42,
+    "name": "Driver AP",
+    "location": [28.744134256049, 77.200160709529],
+    "available": true
+  },
+  {
+    "id": 43,
+    "name": "Driver AQ",
+    "location": [28.745219015625, 77.201255836116],
+    "available": false
+  },
+  {
+    "id": 44,
+    "name": "Driver AR",
+    "location": [28.746078983635, 77.20210269307],
+    "available": true
+  },
+  {
+    "id": 45,
+    "name": "Driver AS",
+    "location": [28.747268389644, 77.20281843901],
+    "available": true
+  },
+  {
+    "id": 46,
+    "name": "Driver AT",
+    "location": [28.748175662221, 77.203482389855],
+    "available": false
+  },
+  {
+    "id": 47,
+    "name": "Driver AU",
+    "location": [28.749164287975, 77.204123876555],
+    "available": true
+  },
+  {
+    "id": 48,
+    "name": "Driver AV",
+    "location": [28.750292039122, 77.205027689896],
+    "available": true
+  },
+  {
+    "id": 49,
+    "name": "Driver AW",
+    "location": [28.751304557071, 77.205858626179],
+    "available": false
+  },
+  {
+    "id": 50,
+    "name": "Driver AX",
+    "location": [28.752047332687, 77.206361953501],
+    "available": true
+  },
+  {
+    "id": 51,
+    "name": "Driver AY",
+    "location": [28.753141324832, 77.207040078484],
+    "available": true
+  },
+  {
+    "id": 52,
+    "name": "Driver AZ",
+    "location": [28.754247832084, 77.207924102312],
+    "available": false
+  },
+  {
+    "id": 53,
+    "name": "Driver BA",
+    "location": [28.755354623219, 77.208544853832],
+    "available": true
+  },
+  {
+    "id": 54,
+    "name": "Driver BB",
+    "location": [28.756482923551, 77.209187506812],
+    "available": true
+  },
+  {
+    "id": 55,
+    "name": "Driver BC",
+    "location": [28.757059905551, 77.209741452744],
+    "available": false
+  },
+  {
+    "id": 56,
+    "name": "Driver BD",
+    "location": [28.758044017266, 77.210321678681],
+    "available": true
+  },
+  {
+    "id": 57,
+    "name": "Driver BE",
+    "location": [28.759370582194, 77.211058132567],
+    "available": true
+  },
+  {
+    "id": 58,
+    "name": "Driver BF",
+    "location": [28.760072130491, 77.211696563734],
+    "available": false
+  },
+  {
+    "id": 59,
+    "name": "Driver BG",
+    "location": [28.761115832508, 77.212369332285],
+    "available": true
+  },
+  {
+    "id": 60,
+    "name": "Driver BH",
+    "location": [28.76235709541, 77.213050071027],
+    "available": true
+  },
+  {
+    "id": 61,
+    "name": "Driver BI",
+    "location": [28.763150132459, 77.213710732943],
+    "available": false
+  },
+  {
+    "id": 62,
+    "name": "Driver BJ",
+    "location": [28.764252301447, 77.214320100786],
+    "available": true
+  },
+  {
+    "id": 63,
+    "name": "Driver BK",
+    "location": [28.765275792113, 77.214981004029],
+    "available": true
+  },
+  {
+    "id": 64,
+    "name": "Driver BL",
+    "location": [28.766353442912, 77.215538342246],
+    "available": false
+  },
+  {
+    "id": 65,
+    "name": "Driver BM",
+    "location": [28.767400723743, 77.216154406335],
+    "available": true
+  },
+  {
+    "id": 66,
+    "name": "Driver BN",
+    "location": [28.768248409232, 77.216825180066],
+    "available": true
+  },
+  {
+    "id": 67,
+    "name": "Driver BO",
+    "location": [28.76909045984, 77.217454477124],
+    "available": false
+  },
+  {
+    "id": 68,
+    "name": "Driver BP",
+    "location": [28.770262898043, 77.218142680024],
+    "available": true
+  },
+  {
+    "id": 69,
+    "name": "Driver BQ",
+    "location": [28.771453566048, 77.218671228254],
+    "available": true
+  },
+  {
+    "id": 70,
+    "name": "Driver BR",
+    "location": [28.772407795424, 77.219321113809],
+    "available": false
+  },
+  {
+    "id": 71,
+    "name": "Driver BS",
+    "location": [28.773189383923, 77.219819827847],
+    "available": true
+  },
+  {
+    "id": 72,
+    "name": "Driver BT",
+    "location": [28.774218548572, 77.220283576611],
+    "available": true
+  },
+  {
+    "id": 73,
+    "name": "Driver BU",
+    "location": [28.775343306318, 77.220975374304],
+    "available": false
+  },
+  {
+    "id": 74,
+    "name": "Driver BV",
+    "location": [28.776520497215, 77.221447673618],
+    "available": true
+  },
+  {
+    "id": 75,
+    "name": "Driver BW",
+    "location": [28.777712643481, 77.22202419089],
+    "available": true
+  },
+  {
+    "id": 76,
+    "name": "Driver BX",
+    "location": [28.778911286982, 77.222831209673],
+    "available": false
+  },
+  {
+    "id": 77,
+    "name": "Driver BY",
+    "location": [28.779766185038, 77.223401538633],
+    "available": true
+  },
+  {
+    "id": 78,
+    "name": "Driver BZ",
+    "location": [28.780890908295, 77.223892510107],
+    "available": true
+  },
+  {
+    "id": 79,
+    "name": "Driver CA",
+    "location": [28.782074992507, 77.224501261676],
+    "available": false
+  },
+  {
+    "id": 80,
+    "name": "Driver CB",
+    "location": [28.783132419229, 77.225070548924],
+    "available": true
+  },
+  {
+    "id": 81,
+    "name": "Driver CC",
+    "location": [28.784318370086, 77.225632153734],
+    "available": true
+  },
+  {
+    "id": 82,
+    "name": "Driver CD",
+    "location": [28.785124890388, 77.226205869552],
+    "available": false
+  },
+  {
+    "id": 83,
+    "name": "Driver CE",
+    "location": [28.786439358468, 77.226889308269],
+    "available": true
+  },
+  {
+    "id": 84,
+    "name": "Driver CF",
+    "location": [28.787515614609, 77.227395607502],
+    "available": true
+  },
+  {
+    "id": 85,
+    "name": "Driver CG",
+    "location": [28.78820859469, 77.227936870178],
+    "available": false
+  },
+  {
+    "id": 86,
+    "name": "Driver CH",
+    "location": [28.789014740872, 77.228526506084],
+    "available": true
+  },
+  {
+    "id": 87,
+    "name": "Driver CI",
+    "location": [28.790187299016, 77.229045503931],
+    "available": true
+  },
+  {
+    "id": 88,
+    "name": "Driver CJ",
+    "location": [28.79140064901, 77.229671679635],
+    "available": false
+  },
+  {
+    "id": 89,
+    "name": "Driver CK",
+    "location": [28.792519230249, 77.230172195342],
+    "available": true
+  },
+  {
+    "id": 90,
+    "name": "Driver CL",
+    "location": [28.793675801418, 77.230732070438],
+    "available": true
+  },
+  {
+    "id": 91,
+    "name": "Driver CM",
+    "location": [28.794746631889, 77.231263795289],
+    "available": false
+  },
+  {
+    "id": 92,
+    "name": "Driver CN",
+    "location": [28.795794063142, 77.231942206235],
+    "available": true
+  },
+  {
+    "id": 93,
+    "name": "Driver CO",
+    "location": [28.796684874382, 77.232414132132],
+    "available": true
+  },
+  {
+    "id": 94,
+    "name": "Driver CP",
+    "location": [28.797675674658, 77.233069372704],
+    "available": false
+  },
+  {
+    "id": 95,
+    "name": "Driver CQ",
+    "location": [28.798759915891, 77.233650956315],
+    "available": true
+  },
+  {
+    "id": 96,
+    "name": "Driver CR",
+    "location": [28.79983416152, 77.234210317857],
+    "available": true
+  },
+  {
+    "id": 97,
+    "name": "Driver CS",
+    "location": [28.800824591463, 77.234725056188],
+    "available": false
+  },
+  {
+    "id": 98,
+    "name": "Driver CT",
+    "location": [28.801856049775, 77.235145458103],
+    "available": true
+  },
+  {
+    "id": 99,
+    "name": "Driver CU",
+    "location": [28.802959356072, 77.235635648309],
+    "available": true
+  },
+  {
+    "id": 100,
+    "name": "Driver CV",
+    "location": [28.803740839532, 77.236078241354],
+    "available": false
+  }
+]
